@@ -16,7 +16,7 @@
 ---
 
 ## 大一下：C# & WPF 現代化桌面開發 (Current Coursework)
-目前正透過課程指定教材 **《Pro WPF 4.5 in C#》** 踏入 Windows 應用程式開發領域。
+透過課程指定教材 **《Pro WPF 4.5 in C#》** 踏入 Windows 應用程式開發領域。
 
 ### 核心學習進度
 * **物件導向思維**: 學習類別 (Class)、物件 (Object) 與封裝概念。
